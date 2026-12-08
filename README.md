@@ -10,7 +10,7 @@ Portafolio de proyectos en Python, desarrollados durante la Tecnicatura Superior
 |---|---|---|
 | 🧾 [**Gestor-Negocios**](./Gestor-Negocios) | Sistema de gestión para pequeños negocios: productos, clientes, ventas, reportes (CSV/PDF) y usuarios con roles. | Python, CSV, ReportLab |
 | 📚 [**Gestor-Alumnos**](./Gestor-Alumnos) | Aplicación de consola para gestionar alumnos: alta, baja, modificación, búsqueda y listado. | Python, POO |
-| 🍦 [*Gestor-Pedidos-Goloso*](https://github.com/F4K3ll/Mi-Portafolio/blob/main/Gestor-Pedidos-Goloso) | App web de pedidos para una heladería: clientes habituales, control de stock, fecha y horario de entrega, tests automáticos y backup automático. | Python, Django, PostgreSQL |
+| 🍦 [*Gestor-Pedidos-Goloso*](https://github.com/F4K3ll/Mi-Portafolio/blob/main/Gestor-Pedidos-Goloso) | App web de pedidos para una heladería: clientes habituales, control de stock, fecha y horario de entrega, tests automáticos y backup automático. | Python, Django, SQLite |
 👉 Entrá a cada carpeta para ver el detalle completo (funcionalidades, instalación y estructura).
 
 ---
