@@ -119,8 +119,6 @@ Los reportes se guardan automáticamente en la carpeta `reportes/`, por ejemplo:
 
 👉 Entrá a cada carpeta para ver el detalle completo (funcionalidades, instalación y estructura).
 
----
-
 ## 👨‍💻 Autor
 
 **Julián Augusto Leguizamón**
