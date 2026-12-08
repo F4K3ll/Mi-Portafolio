@@ -8,7 +8,7 @@
 
 ## 1. Cómo entrar al sistema
 
-Abrí el navegador e ís a:
+Abrí el navegador:
 
 **https://f4k3ll.pythonanywhere.com/pedidos/agenda/**
 
