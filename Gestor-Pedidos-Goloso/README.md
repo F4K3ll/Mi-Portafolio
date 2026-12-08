@@ -19,7 +19,7 @@
 |---|---|---|
 | [Gestor-Negocios](https://github.com/F4K3ll/Mi-Portafolio/tree/main/Gestor-Negocios) | Gestión para pequeños negocios: productos, clientes, ventas, reportes CSV/PDF y usuarios con roles. | Python, CSV, ReportLab |
 | [Gestor-Pedidos-Goloso](https://github.com/F4K3ll/Mi-Portafolio/tree/main/Gestor-Pedidos-Goloso) | App web de pedidos para una heladería: clientes habituales, stock, fecha y horario, tests y backup automático. | Python, Django |
-| [Gestor-Alumnos](https://github.com/F4K3ll/Mi-Portafolio/tree/main/Gestor-Alumnos) | App de consola para gestionar alumnos: alta, baja, modificación, búsqueda y listado. | Python, POO |
+| [Gestor-Alumnos](https://github.com/F4K3ll/Mi-Portafolio/tree/main/Gestor-Alumnos) | App de consola para gestionar alumnos: alta, baja, modificación, búsqueda y listado. | Python, POO, SQLite |
 
 👉 Todos viven en [Mi-Portafolio](https://github.com/F4K3ll/Mi-Portafolio). Entrá a cada carpeta para ver el detalle completo.
 
